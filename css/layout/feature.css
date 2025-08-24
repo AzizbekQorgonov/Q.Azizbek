@@ -1,0 +1,89 @@
+#features {
+    background-color: #181818;
+    padding-top: 162px;
+}
+
+.feature {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.feature-title {
+    max-width: 251px;
+    width: 100%;
+    font-weight: 400;
+    font-size: 52px;
+    line-height: 62px;
+    letter-spacing: 0.2px;
+    color: #FFFFFF;
+}
+
+.feature-subtitle {
+    color: #FFFFFF;
+    max-width: 582px;
+    width: 100%;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0.2px;
+    text-align: center;
+    margin-top: 37px;
+}
+
+.feature-card {
+    margin-top: 80.5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 55px;
+}
+
+.feature-mini_cards {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.feature-mini_card {
+    width: 269px;
+    height: 169px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background: none;
+    align-items: center;
+    justify-content: center;
+}
+
+.feature-mini_card:hover {
+    transition: 0.5s;
+    transform: scale(1.1);
+    box-shadow: gray 1px 1px 10px;
+}
+
+.mini-card_top {
+    width: 269px;
+    display: flex;
+    justify-content: left;
+
+    gap: 13px;
+}
+
+.mini-card_title {
+
+    color: #FFFFFF;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0.1px;
+}
+
+.mini-card_subtitle {
+    color: #FFFFFF;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0.2px;
+}

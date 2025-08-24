@@ -1,0 +1,10 @@
+#Big-img {
+    background-color: #181818;
+}
+
+.big_img {
+    background: none;
+    max-width: 1552px;
+    width: 100%;
+    overflow: hidden;
+}
